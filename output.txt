@@ -1,3 +1,1 @@
-greatest element in your aaray is 45
-smallest element in your aaray is 21
-index  3
+2
